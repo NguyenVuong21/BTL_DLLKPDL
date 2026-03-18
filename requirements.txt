@@ -7,3 +7,5 @@ xgboost
 mlxtend
 shap
 pyyaml
+papermill
+ipykernel
