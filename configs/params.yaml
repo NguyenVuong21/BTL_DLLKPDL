@@ -1,0 +1,17 @@
+paths:
+  raw_path: "data/raw/creditcard.csv"
+  processed_path: "data/processed/cleaned_data.csv"
+  figure_output: "outputs/figures/"
+
+training:
+  test_size: 0.2
+  random_seed: 42
+  scale_pos_weight: 50
+
+semi_supervised:
+  ratios: [0.05, 0.1, 0.2]
+  threshold: 0.9
+
+costs:
+  fn_cost: 100
+  fp_cost: 10

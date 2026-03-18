@@ -1,0 +1,14 @@
+# Không đẩy dữ liệu nặng lên GitHub (Yêu cầu 2.4.3)
+data/raw/*.csv
+data/processed/*.csv
+
+# Bỏ qua các file rác của Python & VS Code
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+.vscode/
+
+# Bỏ qua môi trường ảo
+venv/
+.env
