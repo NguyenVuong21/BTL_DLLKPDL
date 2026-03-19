@@ -19,9 +19,9 @@ def preprocess_pipeline(df, test_size=0.2, random_seed=42):
     return X_train_scaled, X_test_scaled, y_train, y_test
 
 def create_bins_for_mining(X_train_input, y_train_input):
-    # Tạo bản sao từ X_train (đã chia) thay vì dùng df gốc
+    # Tạo bản sao từ X_train thay vì dùng df gốc
     df_bins = X_train_input.copy()
-    
+
     # Tính toán giờ từ cột Time
     df_bins['Hour'] = (df_bins['Time'] // 3600) % 24
     
@@ -34,7 +34,7 @@ def create_bins_for_mining(X_train_input, y_train_input):
                                     labels=['V_Low', 'Low', 'Med', 'High', 'V_High'], 
                                     duplicates='drop')
     
-    # Gán nhãn y_train (Lúc này độ dài sẽ khớp hoàn toàn: 226,980 dòng)
+    # Gán nhãn y_train
     df_bins['Is_Fraud'] = y_train_input.values
     
     return df_bins[['Time_Bin', 'Amount_Bin', 'Is_Fraud']]

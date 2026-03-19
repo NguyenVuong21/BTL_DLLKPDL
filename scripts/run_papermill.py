@@ -16,7 +16,7 @@ try:
     pm.execute_notebook(
         input_nb,
         output_nb,
-        parameters=None # Bạn có thể truyền params từ yaml vào đây nếu muốn
+        parameters=None
     )
     print(f" Đã xuất báo cáo thực thi tại: {output_nb}")
     print(" Kiểm tra thư mục 'outputs/figures' để xem các biểu đồ vừa sinh ra.")

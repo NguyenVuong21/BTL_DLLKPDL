@@ -30,7 +30,6 @@ def plot_eda_all(df, output_path=None):
 
     plt.tight_layout()
 
-    # --- PHẦN QUAN TRỌNG NHẤT ĐỂ RA FILE ẢNH ---
     if output_path:
         # Tạo thư mục outputs/figures nếu nó chưa tồn tại
         os.makedirs(os.path.dirname(output_path), exist_ok=True)
